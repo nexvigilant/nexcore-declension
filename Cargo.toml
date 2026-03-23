@@ -1,0 +1,17 @@
+
+[package]
+name = "nexcore-declension"
+version = "1.0.0"
+edition = "2024"
+rust-version = "1.85"
+authors = ["NexVigilant Team <team@nexvigilant.com>"]
+description = "Latin-inspired architectural primitives — declension classes, component cases, inflected tools, pro-drop inference, and agreement checking"
+license = "LicenseRef-Proprietary"
+
+[dependencies]
+nexcore-lex-primitiva = { version = "0.1.0", path = "../nexcore-lex-primitiva", registry = "nexcore" }
+serde = { version = "1.0.204", features = ["derive"] }
+serde_json = { version = "1.0.120" }
+
+[lints]
+workspace = true
